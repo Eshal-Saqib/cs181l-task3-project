@@ -17,3 +17,10 @@ C++
 
 ## Author
 Air University Student
+## How to Run
+
+Compile marks.cpp using a C++ compiler.
+
+Run the program and enter marks for three subjects.
+
+The program displays the total and average marks.
