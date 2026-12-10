@@ -21,6 +21,7 @@ int main() {
 
     cout << "Total Marks = " << total << endl;
     cout << "Average Marks = " << average << endl;
+    cout << "Marks calculator completed" << endl;
 
     return 0;
 }
